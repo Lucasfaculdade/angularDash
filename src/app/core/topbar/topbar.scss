@@ -1,0 +1,38 @@
+
+.topbar {
+    height: 64px;
+    border-radius: 12px;
+    background: linear-gradient(
+    90deg, rgba(255, 255, 255, 0.03),
+    rgba(255, 255, 255, 0.02));
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 12px;
+    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.5);
+    color: #eef6ff;
+}
+
+.topbar .app-title {
+    font-weight: 600;
+    letter-spacing: 0.2px;
+}
+
+.topbar .spacer {
+    flex: 1;
+}
+
+.mat-icon {
+    opacity: 0.9;
+}
+
+button[mat-icon-button] {
+    background: transparent;
+    border-radius: 10px;
+    transition: background .18s ease;
+}
+
+button[mat-icon-button]:hover {
+    background: rgba(255, 255, 255, 0.03);
+}

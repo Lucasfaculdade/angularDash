@@ -1,0 +1,18 @@
+
+.layout-container {
+    height: calc(100vh - 0px);
+    padding: 20px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent);
+    border-radius: 16px;
+    margin: 16px;
+    box-shadow: 0 8px 40px rgba(2, 6, 23, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.02);
+    overflow: hidden;
+}
+
+mat-sidenav-content {
+    padding: 20px;
+}
+
+.spacer {
+    flex: 1 1 auto;
+}

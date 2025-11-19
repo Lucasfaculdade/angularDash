@@ -1,0 +1,24 @@
+
+:host {
+    display: block;
+    height: 100%;
+}
+
+.mat-nav-list {
+    padding-top: 12px;
+    color: #e6eef8;
+}
+
+.mat-list-item {
+    border-radius: 8px;
+    margin: 6px 8px;
+    transition: background .18s ease, transform .12s ease;
+}
+
+.mat-list-item:hover {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+    transform: translateX(4px);
+}
+
+.mat-list-item mat-icon { margin-right: 12px; opacity: 0.95; }
+.mat-list-item .mat-list-text { font-weight: 500; color: #dfecff;}

@@ -1,0 +1,23 @@
+<div class="dashboard-grid">
+    <mat-card class="metric-card"> <h3>Sells</h3> <p>+12% All of them</p></mat-card>
+    <mat-card class="metric-card"> <h3>Users</h3> <p>1.234</p> </mat-card>
+    <mat-card class="metric-card"> <h3>Assets</h3> <p>98</p> </mat-card>
+
+    <mat-card class="chart-card">
+        <ng-container *ngIf="isBrowser; else ssrPlaceholder">
+            <canvas baseChart
+            [data]="lineChartData"
+            [labels]="lineChartLabels"
+            [options]="lineChartOptions"
+            [type]="'line'">
+
+        </canvas>
+        </ng-container>
+
+        <ng-template #ssrPlaceholder>
+            <div class="chart-placeholder">
+            Gráfico disponível apenas no navegador
+            </div>
+        </ng-template>
+    </mat-card>
+</div>
